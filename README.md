@@ -1,4 +1,4 @@
-🌿 Potato Plant Disease Detection System using Deep Learning
+## 🌿 Potato Plant Disease Detection System using Deep Learning
 
 An AI-powered web application that detects diseases in potato plants (leaf and tuber) in real time using Convolutional Neural Networks (CNNs), transfer learning, and computer vision.
 🔗 Live Interactive Demo: (Add your Streamlit Cloud URL here after deployment)
@@ -63,7 +63,7 @@ Potato_plant_disease_detection/
 └── README.md
 ```
 
-#⚙️ Local Installation & Setup
+## ⚙️ Local Installation & Setup
 
 1. Clone the repository:bash
    git clone https://github.com/Yashas-021/Potato_plant_disease_detection.git
@@ -74,9 +74,11 @@ Potato_plant_disease_detection/
    python -m venv venv
 
    Windows:
+
    .\venv\Scripts\activate
 
    macOS/Linux:
+
    source venv/bin/activate
    Use code with caution.
 
@@ -88,7 +90,7 @@ Potato_plant_disease_detection/
    python -m streamlit run app1.py
    Use code with caution.
 
-🧪 Quick Testing
+## 🧪 Quick Testing
 
 1. Open the live demo (or run locally).
 2. Register/Log in via the sidebar menu.
