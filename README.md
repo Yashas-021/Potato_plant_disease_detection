@@ -63,7 +63,7 @@ Potato_plant_disease_detection/
 └── README.md
 ```
 
-##⚙️ Local Installation & Setup
+#⚙️ Local Installation & Setup
 
 1. Clone the repository:bash
    git clone https://github.com/Yashas-021/Potato_plant_disease_detection.git
@@ -73,14 +73,12 @@ Potato_plant_disease_detection/
 2. Create and activate a virtual environment:bash
    python -m venv venv
 
-## Windows:
+   Windows:
+   .\venv\Scripts\activate
 
-.\venv\Scripts\activate
-
-## macOS/Linux:
-
-source venv/bin/activate
-Use code with caution.
+   macOS/Linux:
+   source venv/bin/activate
+   Use code with caution.
 
 3. Install dependencies:bash
    pip install -r requirements.txt
