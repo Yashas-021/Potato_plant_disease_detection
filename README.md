@@ -79,11 +79,16 @@ Potato_plant_disease_detection/
 # macOS/Linux:
 
 source venv/bin/activate
-Use code with caution. 3. Install dependencies:bash
-pip install -r requirements.txt
-Use code with caution. 4. Run the Streamlit app:bash
-python -m streamlit run app1.py
+
 Use code with caution.
+
+3. Install dependencies:bash
+   pip install -r requirements.txt
+   Use code with caution.
+
+4. Run the Streamlit app:bash
+   python -m streamlit run app1.py
+   Use code with caution.
 
 🧪 Quick Testing
 
