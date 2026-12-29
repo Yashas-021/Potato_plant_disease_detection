@@ -47,19 +47,21 @@ Potato Tuber Disease Detection 98.76%
 • Web Application & UI: Streamlit, streamlit-option-menu
 • Database: SQLite (potato_app.db)
 
-📁 Project Structure
+## 📁 Project Structure
 
+```text
 Potato_plant_disease_detection/
-├── sample_images/ # Sample leaf & tuber images for live testing
-├── app1.py # Main Streamlit application & inference pipeline
-├── about.py # Project overview & model documentation page
-├── chatbot.py # Interactive plant care assistant module
-├── potato_leaf_model.h5 # Trained InceptionV3 weights (Leaf classification)
-├── final_model_B3.keras # Trained EfficientNet-B3 weights (Tuber classification)
-├── potato_app.db # SQLite database for user accounts & history
-├── packages.txt # Linux system dependencies for OpenCV
-├── requirements.txt # Python package dependencies
+├── sample_images/              # Sample leaf & tuber images for live testing
+├── app1.py                     # Main Streamlit application & inference pipeline
+├── about.py                    # Project overview & model documentation page
+├── chatbot.py                  # Interactive plant care assistant module
+├── potato_leaf_model.h5        # Trained InceptionV3 weights (Leaf classification)
+├── final_model_B3.keras        # Trained EfficientNet-B3 weights (Tuber classification)
+├── potato_app.db               # SQLite database for user accounts & history
+├── packages.txt                # Linux system dependencies for OpenCV
+├── requirements.txt            # Python package dependencies
 └── README.md
+```
 
 ⚙️ Local Installation & Setup
 
