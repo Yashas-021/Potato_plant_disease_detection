@@ -1,0 +1,26 @@
+# Core ML & Deep Learning
+tensorflow==2.19.0
+keras==3.5.0
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.2
+h5py==3.11.0
+protobuf==4.25.3
+
+# Image Processing (Headless for Linux/Streamlit Cloud)
+opencv-python-headless==4.10.0.84
+Pillow==10.4.0
+
+# Streamlit & UI Components
+streamlit==1.39.0
+streamlit-option-menu==0.4.0
+pyarrow<18.0.0
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Chatbot & Audio Features (Keep only if app1.py imports them)
+sentence-transformers
+speechrecognition
+streamlit-mic-recorder
